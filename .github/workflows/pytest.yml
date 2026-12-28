@@ -60,3 +60,4 @@ jobs:
         with:
           pytest-coverage-path: /opt/bench/apps/communications/pytest-coverage.txt
           pytest-xml-coverage-path: /opt/bench/apps/communications/coverage.xml
+          report-only-changed-files: true
