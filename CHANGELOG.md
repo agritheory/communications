@@ -5,6 +5,24 @@ For license information, please see license.txt-->
 
 <!-- version list -->
 
+## v16.0.1 (2026-12-29)
+
+### Bug Fixes
+
+- Add missing fields to event customization
+  ([`83fe962`](https://github.com/agritheory/communications/commit/83fe9624b859c2990f8e32dae9ed18030af5aad5))
+
+### Chores
+
+- Sync pyproject.toml version with published v16.0.0 release
+  ([`694283b`](https://github.com/agritheory/communications/commit/694283bfb20b6c39abf195b5fd2ecb51bc811219))
+
+### Continuous Integration
+
+- Run tests with the cached bench image
+  ([`acddde4`](https://github.com/agritheory/communications/commit/acddde4bd8d09dd5428155f699737c81b6a6eeaa))
+
+
 ## v15.9.0 (2026-07-08)
 
 ### Documentation

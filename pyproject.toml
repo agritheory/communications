@@ -1,6 +1,6 @@
 [project]
 name = "communications"
-version = "16.0.0"
+version = "16.0.1"
 description = "Messaging and telephony extensions for Frappe"
 readme = "README.md"
 requires-python = ">=3.14,<3.15"
